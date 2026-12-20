@@ -125,6 +125,12 @@ retrieval mode is in use.
 
 Rebuild the frontend (step 4), re-zip (step 6) and redeploy. App settings and the SQLite file persist.
 
+**Alternative: deploy from GitHub.** The live app uses this. Connect the repo in the web app's **Deployment Center**
+(GitHub, user-assigned identity). Azure commits a workflow that expects the Python app at the repo root, so it
+fails the first time. Edit it so the build job builds `frontend/`, runs the backend tests and uploads only
+`backend/` (see `.github/workflows/main_skillloop-ja.yml`). After that, every push to `main` deploys, and a
+failing test stops the deploy.
+
 ---
 
 ## Free-tier limitations (check current Azure pricing pages before relying on these)

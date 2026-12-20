@@ -1,7 +1,7 @@
 # Try it yourself: step-by-step walkthrough (about 15 minutes)
 
+- Live app: https://skillloop-ja-cpc7cjajg8fvarhx.westus2-01.azurewebsites.net
 - Code: https://github.com/Dj112002/skillloop
-- There's no public live site yet. Run it on your own computer (setup below).
 
 ## What this app does
 
@@ -14,7 +14,16 @@ interview or coding practice.
 
 ## Before you start
 
-**Run it locally** (needs Python 3.11+ and Node 18+):
+**On the live site:**
+
+- **The first load can take up to a minute.** The site runs on Azure's free tier, which sleeps when nobody has used
+  it for a while.
+- Everything is already set up there: Nova, cloud search and voice.
+- Sample files to upload are in the repo at
+  [`backend/evals/fixtures/`](https://github.com/Dj112002/skillloop/tree/main/backend/evals/fixtures). Download the
+  ones a step mentions.
+
+**Or run it locally** (needs Python 3.11+ and Node 18+):
 
 ```bash
 cp .env.example .env              # then add your keys (see below)
@@ -97,7 +106,7 @@ Things to try:
 - **Other languages** (JavaScript, SQL and so on) get a written review against a rubric, clearly marked
   **not executed**.
 
-## Step 5: Voice and hands-free (about 3 minutes, needs Speech keys)
+## Step 5: Voice and hands-free (about 3 minutes)
 
 1. In any session, switch to **Voice** at the top.
 2. **Push-to-talk:** tap the mic, speak, tap again. The transcript appears in the text box so you can fix it before

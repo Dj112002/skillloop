@@ -4,6 +4,9 @@
 add your own materials or requirements, and work through questions and exercises with **Nova, your practice coach**,
 by chat or by voice.
 
+- **Live app:** https://skillloop-ja-cpc7cjajg8fvarhx.westus2-01.azurewebsites.net (free tier, so the first load can take up to a minute)
+- **Walkthrough:** [docs/WALKTHROUGH.md](docs/WALKTHROUGH.md), a 15-minute guided tour
+
 It isn't tied to any age, curriculum, subject, job, language or framework. There are three flexible starting paths
 plus a free-text prompt:
 
