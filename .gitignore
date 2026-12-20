@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Local data, uploads, databases
+data/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+uploads/
+tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+backend/evals/results.json
+
+# Node / build output
+node_modules/
+frontend/dist/
+backend/web/
+*.tsbuildinfo
+.vite/
+
+# Deployment artefacts
+*.zip
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

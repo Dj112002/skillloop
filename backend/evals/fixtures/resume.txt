@@ -1,0 +1,13 @@
+Alex Rivera — Data Analyst (sample resume for testing)
+
+Experience
+Retail Insights Co. — Data Analyst (2022–present)
+- Built a weekly sales dashboard used by 40 store managers; cut manual reporting time by 6 hours a week.
+- Wrote SQL pipelines joining point-of-sale and inventory tables to flag stock-outs.
+- Ran an A/B test on email promotions that lifted conversion by 3.2 percentage points.
+
+Projects
+Churn prediction notebook: logistic regression in Python (pandas, scikit-learn) with 0.81 AUC.
+
+Skills
+SQL, Python, pandas, data visualisation, stakeholder communication

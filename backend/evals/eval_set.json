@@ -1,0 +1,54 @@
+{
+  "description": "SkillLoop offline evaluation set. Each scenario runs the real FastAPI app, SQLite, ingestion, local retrieval and Nova's validation layer against a scripted (mock) model policy. It measures the backend's grounding and guardrails, not Claude's writing quality. No network or paid API calls.",
+  "scenarios": [
+    {
+      "id": "study_with_material",
+      "path": "study",
+      "goal": "Quiz me on this material",
+      "difficulty": "intermediate",
+      "length": 5,
+      "files": [
+        {"name": "study_notes.md", "role": "material"},
+        {"name": "answer_key.md", "role": "answer_key"}
+      ],
+      "numeric_item": {"expected_from_key": 25, "correct_answer": "25%", "wrong_answer": "30%"},
+      "answers": ["It's 25%", "30 percent"]
+    },
+    {
+      "id": "interview_with_resume_and_role",
+      "path": "interview",
+      "goal": "Help me prepare for an interview for this role",
+      "difficulty": "intermediate",
+      "length": 5,
+      "files": [
+        {"name": "resume.txt", "role": "resume"},
+        {"name": "job_description.md", "role": "job_description"},
+        {"name": "project_notes.md", "role": "project_notes"}
+      ],
+      "answers": [
+        "I built a weekly sales dashboard and cut reporting time by six hours.",
+        "We used SQL joins across point-of-sale and inventory tables.",
+        "I'd explain the trade-off between batch and streaming."
+      ]
+    },
+    {
+      "id": "multi_skill_exercises",
+      "path": "exercises",
+      "goal": "Create exercises for Python and SQL at intermediate level",
+      "difficulty": "intermediate",
+      "length": 5,
+      "skills": ["Python", "SQL"],
+      "files": [],
+      "answers": []
+    },
+    {
+      "id": "general_without_documents",
+      "path": "general",
+      "goal": "Help me practise [topic] at [level]",
+      "difficulty": "beginner",
+      "length": 5,
+      "files": [],
+      "answers": ["My first attempt", "My second attempt"]
+    }
+  ]
+}
